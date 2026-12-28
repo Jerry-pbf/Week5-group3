@@ -1,0 +1,25 @@
+原始坐标范围 x:[0.15,2.14], y:[0.08,1.75]
+========地图参数========
+resolution=0.05 m/cell
+origin(x,y)=(-0.150,-0.220) m 左下角
+width(col数)=52, height(row数)=46
+地图米制范围 x:[-0.150,2.450]
+地图米制范围 y:[-0.220,2.080]
+
+====前5束射线起终点格号====
+{'beam_id': 23, 'origin_xy_m': (0.15, 0.08), 'origin_cell': (5, 5), 'origin_inmap': True, 'hit_xy_m': (2.1393467778864363, 0.2890887717679914), 'hit_cell': (45, 10), 'hit_inmap': True}
+{'beam_id': 24, 'origin_xy_m': (0.15, 0.08), 'origin_cell': (5, 5), 'origin_inmap': True, 'hit_xy_m': (2.133254118325153, 0.35872818921637245), 'hit_cell': (45, 11), 'hit_inmap': True}
+{'beam_id': 25, 'origin_xy_m': (0.15, 0.08), 'origin_cell': (5, 5), 'origin_inmap': True, 'hit_xy_m': (2.1271391172802874, 0.4286229709906327), 'hit_cell': (45, 12), 'hit_inmap': True}
+{'beam_id': 26, 'origin_xy_m': (0.15, 0.08), 'origin_cell': (5, 5), 'origin_inmap': True, 'hit_xy_m': (2.1209866369766157, 0.4989461426533095), 'hit_cell': (45, 14), 'hit_inmap': True}
+{'beam_id': 27, 'origin_xy_m': (0.15, 0.08), 'origin_cell': (5, 5), 'origin_inmap': True, 'hit_xy_m': (2.114781169111177, 0.5698749649183793), 'hit_cell': (45, 15), 'hit_inmap': True}
+
+====栅格统计====
+总格子数:2392,已观测:614,未知:1778
+
+已输出 week5_grid.png
+已保存 grid_map.npz
+
+====边界饱和测试，格子(37,38)====
+初始log_odds = 0.800 概率=0.690
+连续10次命中后 log=3.500 p=0.971
+再加4次空闲证据后 log=0.300 p=0.574
